@@ -25,7 +25,7 @@ const initialState: Store = {
   images: [],
 };
 
-const storeData: StateCreator<Store & Actions> = (set) => ({
+const storeData: StateCreator<AppConfigStore> = (set) => ({
   ...initialState,
   setWaitingTimeAfterVoting: (ms) =>
     set(() => ({ waitingTimeAfterVoting: ms })),
