@@ -1,5 +1,5 @@
 import {
-    addDoc,
+  addDoc,
   collection,
   doc,
   getCountFromServer,

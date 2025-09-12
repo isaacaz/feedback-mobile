@@ -13,7 +13,7 @@ import {
 import { FirebaseDB } from "@/firebase/config";
 
 import { FirebaseParamsQuery } from "@/modules/shared/types/firebase-params-query";
-import { Department } from "../schema";
+import { Department } from "../data/schema";
 
 const FIREBASE_KEY = "Departments";
 
