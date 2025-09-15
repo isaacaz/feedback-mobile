@@ -70,7 +70,6 @@ export const useDeviceCreate = () => {
       });
     },
     onError: (error: any) => {
-      console.log(error);
       return error;
     },
   });

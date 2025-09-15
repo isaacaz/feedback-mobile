@@ -1,6 +1,15 @@
+import { Image } from "expo-image";
+
+import {
+  ActivityIndicator,
+  Text,
+  useWindowDimensions,
+  View,
+} from "react-native";
+
+import { Button } from "@/components/ui/button";
 import { Level } from "@/modules/levels/data/schema";
 import { useLevels } from "@/modules/levels/hooks/use-levels";
-import { ActivityIndicator, Text, useWindowDimensions, View } from "react-native";
 
 type Props = {
   onSendSatisfaction: (level: Level) => void;
@@ -10,20 +19,6 @@ const LevelsList: React.FC<Props> = ({ onSendSatisfaction }) => {
   const levelsQuery = useLevels();
 
   const { width } = useWindowDimensions();
-
-  //const [orientation, setOrientation] = useState<ScreenOrientation.Orientation | null>(null)
-
-  /*useEffect(() => {
-    ScreenOrientation.getOrientationAsync().then((orientation) => {
-      setOrientation(orientation)
-    })
-  }, [])*/
-
-  /*ScreenOrientation.addOrientationChangeListener((newOrientation) => {
-
-    setOrientation(newOrientation.orientationInfo.orientation);
-
-  });*/
 
   if (levelsQuery.isLoading) return <ActivityIndicator size={50} />;
   if (levelsQuery.isError) return <Text>Error...</Text>;
@@ -56,8 +51,6 @@ const LevelsList: React.FC<Props> = ({ onSendSatisfaction }) => {
                     marginHorizontal: "auto",
                   }}
                   contentFit="cover"
-                  // className="w-40 h-40 object-contain"
-                  //PlaceholderContent={<Skeleton className="w-40 h-40 rounded-full" />}
                 />
               </View>
 

@@ -35,7 +35,6 @@ export default (props: any) => {
           y1={1}
           x2={0.5}
           y2={0}
-          // xlinkHref="#prefix__a"
         />
       </Defs>
       <G data-name="Group 20">
