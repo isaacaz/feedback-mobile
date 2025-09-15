@@ -1,4 +1,4 @@
-import React from "react";
+import * as React from "react";
 import { Platform, Text as RNText } from "react-native";
 
 import { SlottableTextProps, TextRef } from "../primitives/types";
