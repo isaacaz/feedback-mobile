@@ -1,5 +1,5 @@
-import { Check, ChevronDown, Plus, Smartphone } from "lucide-react-native";
-import { Link, router } from "expo-router";
+import { Check, ChevronDown, Plus, Smartphone } from "~/components/icons";
+import { Href, Link, router } from "expo-router";
 
 import { View } from "react-native";
 import { ScrollView } from "react-native-gesture-handler";
@@ -11,13 +11,13 @@ import {
   BottomSheetFlatList,
   BottomSheetHeader,
   BottomSheetOpenTrigger,
-} from "@/components/ui/bottom-sheet.native";
-import { Button } from "@/components/ui/button";
-import { Text } from "@/components/ui/text";
-import { cn } from "@/lib/utils";
-import { Device } from "@/modules/devices/data/schema";
-import { useDeviceStore } from "@/store/use-device-store";
-import { useRegistrationDeviceStore } from "@/store/use-registration-device-store";
+} from "~/components/ui/bottom-sheet.native";
+import { Button } from "~/components/ui/button";
+import { Text } from "~/components/ui/text";
+import { cn } from "~/lib/utils";
+import { Device } from "~/modules/devices/data/schema";
+import { useDeviceStore } from "~/store/use-device-store";
+import { useRegistrationDeviceStore } from "~/store/use-registration-device-store";
 
 const DevicesPage = () => {
   const { registeredDevices } = useRegistrationDeviceStore();
@@ -112,7 +112,7 @@ const DevicesPage = () => {
           </BottomSheetContent>
         </BottomSheet>
 
-        <Link href={"/register-department"} asChild>
+        <Link href={"/register-department" as Href} asChild>
           <Button
             className={cn(
               "w-3/4 md:w-1/2 flex-row items-center justify-between mt-5"

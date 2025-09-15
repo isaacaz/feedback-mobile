@@ -5,7 +5,7 @@ import * as React from "react";
 import { View } from "react-native";
 import { interpolate } from "react-native-reanimated";
 
-import { useAnnouncements } from "@/modules/announcements/hooks/use-announcement";
+import { useAnnouncements } from "~/modules/announcements/hooks/use-announcement";
 
 type Props = {
   width: number;

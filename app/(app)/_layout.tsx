@@ -3,16 +3,16 @@ import { Slot } from "expo-router";
 import { useEffect } from "react";
 import { Alert, useWindowDimensions } from "react-native";
 
-import { Dialog, DialogContent, DialogTitle } from "@/components/ui/dialog";
-import { Progress } from "@/components/ui/progress";
-import useUpdater from "@/hooks/use-updater";
-import { useDepartment } from "@/modules/departments/hooks/use-departments";
+import { Dialog, DialogContent, DialogTitle } from "~/components/ui/dialog";
+import { Progress } from "~/components/ui/progress";
+import useUpdater from "~/hooks/use-updater";
+import { useDepartment } from "~/modules/departments/hooks/use-departments";
 import {
   useDevice,
   useDeviceRealtime,
-} from "@/modules/devices/hooks/use-devices";
-import { useUser } from "@/modules/users/hooks/use-users";
-import { useDeviceStore } from "@/store/use-device-store";
+} from "~/modules/devices/hooks/use-devices";
+import { useUser } from "~/modules/users/hooks/use-users";
+import { useDeviceStore } from "~/store/use-device-store";
 
 const Layout = () => {
   const update = useUpdater();

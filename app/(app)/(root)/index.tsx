@@ -2,31 +2,31 @@ import { toast } from "@backpackapp-io/react-native-toast";
 import * as ScreenOrientation from "expo-screen-orientation";
 import Constants from "expo-constants";
 import * as ExpoNavigationBar from "expo-navigation-bar";
-import { Link } from "expo-router";
-import { Bolt } from "lucide-react-native";
+import { Href, Link } from "expo-router";
+import { Bolt } from "~/components/icons";
 import { ImageBackground } from "expo-image";
 
 import { useEffect, useState } from "react";
 import { ScrollView, useWindowDimensions, View } from "react-native";
 
-import { useIsIdle } from "@/context/idle";
-import { Level } from "@/modules/levels/data/schema";
-import { useRatingCreate } from "@/modules/rating/hooks/use-rating-mutations";
-import { useAppConfigStore } from "@/store/use-app-config";
-import { useDeviceStore } from "@/store/use-device-store";
-import { sleep } from "@/lib/sleep";
+import { useIsIdle } from "~/context/idle";
+import { Level } from "~/modules/levels/data/schema";
+import { useRatingCreate } from "~/modules/rating/hooks/use-rating-mutations";
+import { useAppConfigStore } from "~/store/use-app-config";
+import { useDeviceStore } from "~/store/use-device-store";
+import { sleep } from "~/lib/sleep";
 import {
   Dialog,
   DialogContent,
   DialogDescription,
   DialogHeader,
   DialogTitle,
-} from "@/components/ui/dialog";
-import { AdsCarousel } from "@/modules/shared/components/ads-carousel";
-import { Text } from "@/components/ui/text";
-import LevelsList from "@/modules/satisfaction-survey/components/levels-list";
-import ActiveUserInfo from "@/modules/satisfaction-survey/components/active-user-info";
-import { SuccessAnimation } from "@/modules/satisfaction-survey/components/success-animation";
+} from "~/components/ui/dialog";
+import { AdsCarousel } from "~/modules/shared/components/ads-carousel";
+import { Text } from "~/components/ui/text";
+import LevelsList from "~/modules/satisfaction-survey/components/levels-list";
+import ActiveUserInfo from "~/modules/satisfaction-survey/components/active-user-info";
+import { SuccessAnimation } from "~/modules/satisfaction-survey/components/success-animation";
 
 const IndexPage = () => {
   const ratingCreateMutation = useRatingCreate();
@@ -141,7 +141,7 @@ const IndexPage = () => {
 
             <ActiveUserInfo className="absolute bottom-2 left-2" />
             <View className="absolute top-2 left-2">
-              <Link href={"/settings"}>
+              <Link href={"/settings" as Href}>
                 <Bolt className="text-muted" />
               </Link>
             </View>

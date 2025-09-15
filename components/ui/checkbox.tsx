@@ -1,10 +1,10 @@
-import { Check } from "lucide-react-native";
+import { Check } from "~/components/icons";
 
 import React from "react";
 import { Platform } from "react-native";
 
 import * as CheckboxPrimitive from "../primitives/checkbox";
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 
 const Checkbox = React.forwardRef<
   React.ComponentRef<typeof CheckboxPrimitive.Root>,

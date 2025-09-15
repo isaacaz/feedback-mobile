@@ -1,7 +1,7 @@
 import React from "react";
 import { TextInput } from "react-native";
 
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 
 const Textarea = React.forwardRef<
   React.ComponentRef<typeof TextInput>,

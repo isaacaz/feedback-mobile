@@ -7,9 +7,9 @@ import {
   View,
 } from "react-native";
 
-import { Button } from "@/components/ui/button";
-import { Level } from "@/modules/levels/data/schema";
-import { useLevels } from "@/modules/levels/hooks/use-levels";
+import { Button } from "~/components/ui/button";
+import { Level } from "~/modules/levels/data/schema";
+import { useLevels } from "~/modules/levels/hooks/use-levels";
 
 type Props = {
   onSendSatisfaction: (level: Level) => void;

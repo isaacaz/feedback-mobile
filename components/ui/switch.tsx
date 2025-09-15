@@ -8,8 +8,8 @@ import Animated, {
 } from "react-native-reanimated";
 
 import * as SwitchPrimitives from "../primitives/switch";
-import { cn } from "@/lib/utils";
-import { useColorScheme } from "@/lib/useColorScheme";
+import { cn } from "~/lib/utils";
+import { useColorScheme } from "~/lib/useColorScheme";
 
 const SwitchWeb = React.forwardRef<
   React.ComponentRef<typeof SwitchPrimitives.Root>,

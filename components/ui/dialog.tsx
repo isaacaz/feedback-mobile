@@ -1,11 +1,11 @@
-import { X } from "lucide-react-native";
+import { X } from "~/components/icons";
 
 import React from "react";
 import { Platform, StyleSheet, View } from "react-native";
 import Animated, { FadeIn, FadeOut } from "react-native-reanimated";
 
 import * as DialogPrimitive from "../primitives/dialog";
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 
 const Dialog = DialogPrimitive.Root;
 

@@ -5,9 +5,9 @@ import {
   ChevronRight,
   Info,
   Loader2,
-} from "lucide-react-native";
+} from "~/components/icons";
 import { toast } from "@backpackapp-io/react-native-toast";
-import { router } from "expo-router";
+import { Href, router } from "expo-router";
 
 import { View } from "react-native";
 import { ScrollView } from "react-native-gesture-handler";
@@ -19,19 +19,19 @@ import {
   BottomSheetFlatList,
   BottomSheetHeader,
   BottomSheetOpenTrigger,
-} from "@/components/ui/bottom-sheet.native";
-import { Button } from "@/components/ui/button";
-import { Text } from "@/components/ui/text";
+} from "~/components/ui/bottom-sheet.native";
+import { Button } from "~/components/ui/button";
+import { Text } from "~/components/ui/text";
 import {
   Tooltip,
   TooltipContent,
   TooltipTrigger,
-} from "@/components/ui/tooltip";
-import { cn } from "@/lib/utils";
-import { Department } from "@/modules/departments/data/schema";
-import { useDepartments } from "@/modules/departments/hooks/use-departments";
-import { SelectDepartmentAnimation } from "@/modules/onboarding/components/select-department-animation";
-import { useRegistrationDeviceStore } from "@/store/use-registration-device-store";
+} from "~/components/ui/tooltip";
+import { cn } from "~/lib/utils";
+import { Department } from "~/modules/departments/data/schema";
+import { useDepartments } from "~/modules/departments/hooks/use-departments";
+import { SelectDepartmentAnimation } from "~/modules/onboarding/components/select-department-animation";
+import { useRegistrationDeviceStore } from "~/store/use-registration-device-store";
 
 const RegisterDepartmentPage = () => {
   const departmentsQuery = useDepartments({
@@ -55,7 +55,7 @@ const RegisterDepartmentPage = () => {
   const onNextStep = () => {
     if (!department) return toast.error("Selecciona un departamento");
 
-    router.push("/register-name");
+    router.push("/register-name" as Href);
   };
   const isLoading = departmentsQuery.isLoading || departmentsQuery.isPending;
   const isError = departmentsQuery.isError;

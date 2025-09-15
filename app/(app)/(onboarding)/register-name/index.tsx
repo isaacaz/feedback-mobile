@@ -1,6 +1,6 @@
 import { toast } from "@backpackapp-io/react-native-toast";
-import { router } from "expo-router";
-import { ChevronRight } from "lucide-react-native";
+import { Href, router } from "expo-router";
+import { ChevronRight } from "~/components/icons";
 
 import { View } from "react-native";
 import {
@@ -12,13 +12,13 @@ import Reanimated, {
   useSharedValue,
 } from "react-native-reanimated";
 
-import { Button } from "@/components/ui/button";
-import { Input } from "@/components/ui/input";
-import { Text } from "@/components/ui/text";
-import { useDeviceCreate } from "@/modules/devices/hooks/use-device-mutations";
-import { DeviceNameAnimation } from "@/modules/onboarding/components/device-name-animation";
-import { useDeviceStore } from "@/store/use-device-store";
-import { useRegistrationDeviceStore } from "@/store/use-registration-device-store";
+import { Button } from "~/components/ui/button";
+import { Input } from "~/components/ui/input";
+import { Text } from "~/components/ui/text";
+import { useDeviceCreate } from "~/modules/devices/hooks/use-device-mutations";
+import { DeviceNameAnimation } from "~/modules/onboarding/components/device-name-animation";
+import { useDeviceStore } from "~/store/use-device-store";
+import { useRegistrationDeviceStore } from "~/store/use-registration-device-store";
 
 const useKeyboardAnimation = () => {
   const progress = useSharedValue(0);
@@ -27,7 +27,7 @@ const useKeyboardAnimation = () => {
   useKeyboardHandler({
     onMove: (e) => {
       "worklet";
-      
+
       progress.value = e.progress;
       height.value = e.height;
     },
@@ -62,7 +62,7 @@ const RegisterNamePage = () => {
     const id = await deviceCreateMutation.mutateAsync();
     if (id) {
       setId(id);
-      router.replace("/confirmation");
+      router.replace("/confirmation" as Href);
     }
   };
 

@@ -1,9 +1,9 @@
 import { useState } from "react";
 import { Text, View } from "react-native";
 
-import { sleep } from "@/lib/sleep";
 import LevelsList from "../components/levels-list";
 import { SuccessAnimation } from "../components/success-animation";
+import { sleep } from "~/lib/sleep";
 
 const SatisfactionSurveyPage = () => {
   const [showSuccess, setShowSuccess] = useState(false);

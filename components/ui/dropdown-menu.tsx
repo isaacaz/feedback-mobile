@@ -3,7 +3,7 @@ import {
   ChevronDown,
   ChevronRight,
   ChevronUp,
-} from "lucide-react-native";
+} from "~/components/icons";
 
 import React from "react";
 import {
@@ -16,7 +16,7 @@ import {
 } from "react-native";
 
 import * as DropdownMenuPrimitive from "../primitives/dropdown-menu";
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 import { TextClassContext } from "./text";
 
 const DropdownMenu = DropdownMenuPrimitive.Root;

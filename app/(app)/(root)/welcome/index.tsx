@@ -1,14 +1,14 @@
 import { router } from "expo-router";
-import { ChevronRight } from "lucide-react-native";
+import { ChevronRight } from "~/components/icons";
 
 import { View } from "react-native";
 import { ScrollView } from "react-native-gesture-handler";
 
-import { Button } from "@/components/ui/button";
-import { Text } from "@/components/ui/text";
-import { ConfirmationSuccessAnimation } from "@/modules/onboarding/components/confirmation-success-animation";
-import { useDeviceStore } from "@/store/use-device-store";
-import { useRegistrationDeviceStore } from "@/store/use-registration-device-store";
+import { Button } from "~/components/ui/button";
+import { Text } from "~/components/ui/text";
+import { ConfirmationSuccessAnimation } from "~/modules/onboarding/components/confirmation-success-animation";
+import { useDeviceStore } from "~/store/use-device-store";
+import { useRegistrationDeviceStore } from "~/store/use-registration-device-store";
 
 const WelcomePage = () => {
   const { setCompleteRegistration, addNewDevice } =

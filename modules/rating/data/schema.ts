@@ -1,7 +1,7 @@
 import z from "zod";
 
-import { deviceSchema } from "@/modules/devices/data/schema";
-import { levelSchema } from "@/modules/levels/data/schema";
+import { deviceSchema } from "~/modules/devices/data/schema";
+import { levelSchema } from "~/modules/levels/data/schema";
 
 export const ratingSchema = z.object({
   id: z.string(),

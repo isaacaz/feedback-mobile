@@ -8,7 +8,7 @@ import { useEffect } from "react";
 
 import deviceService from "../services/device-service";
 import { Device } from "../data/schema";
-import { useDeviceStore } from "@/store/use-device-store";
+import { useDeviceStore } from "~/store/use-device-store";
 
 export const useDevices = () =>
   useQuery({

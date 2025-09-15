@@ -12,12 +12,12 @@ import { KeyboardProvider } from "react-native-keyboard-controller";
 import { GestureHandlerRootView } from "react-native-gesture-handler";
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
-import { NAV_THEME } from "@/lib/constants";
-import { useAppConfigStore } from "@/store/use-app-config";
-import { useColorScheme } from "@/lib/useColorScheme";
-import { setAndroidNavigationBar } from "@/lib/android-navigation-bar";
-import { IdleProvider } from "@/context/idle";
-import { PortalHost } from "@/components/primitives/portal";
+import { NAV_THEME } from "~/lib/constants";
+import { useAppConfigStore } from "~/store/use-app-config";
+import { useColorScheme } from "~/lib/useColorScheme";
+import { setAndroidNavigationBar } from "~/lib/android-navigation-bar";
+import { IdleProvider } from "~/context/idle";
+import { PortalHost } from "~/components/primitives/portal";
 
 LogBox.ignoreLogs(["Cannot record touch end without a touch start"]);
 

@@ -1,11 +1,11 @@
 import { create, StateCreator } from "zustand";
 import { persist } from "zustand/middleware";
 
-import mmkvMiddleware from "@/lib/storage/mmkv-middleware";
+import mmkvMiddleware from "../lib/storage/mmkv-middleware";
 import { useRegistrationDeviceStore } from "./use-registration-device-store";
-import { Department } from "@/modules/departments/data/schema";
-import { Device } from "@/modules/devices/data/schema";
-import { User } from "@/modules/users/data/schema";
+import { Department } from "../modules/departments/data/schema";
+import { Device } from "../modules/devices/data/schema";
+import { User } from "../modules/users/data/schema";
 
 type Store = {
   device: Device;

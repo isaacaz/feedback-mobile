@@ -9,7 +9,7 @@ import {
   where,
 } from "firebase/firestore";
 
-import { FirebaseDB } from "@/firebase/config";
+import { FirebaseDB } from "~/firebase/config";
 
 import { Resource, ResourceWithoutId } from "../data/schema";
 

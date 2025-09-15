@@ -1,7 +1,7 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 import { toast } from "@backpackapp-io/react-native-toast";
 
-import { useRegistrationDeviceStore } from "@/store/use-registration-device-store";
+import { useRegistrationDeviceStore } from "~/store/use-registration-device-store";
 
 import * as ExpoApplication from "expo-application";
 import * as ExpoDevice from "expo-device";

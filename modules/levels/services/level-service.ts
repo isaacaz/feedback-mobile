@@ -12,8 +12,8 @@ import {
   where,
 } from "firebase/firestore";
 
-import { FirebaseDB } from "@/firebase/config";
-import resourceService from "@/modules/resources/services/resource-service";
+import { FirebaseDB } from "~/firebase/config";
+import resourceService from "~/modules/resources/services/resource-service";
 import { Level, LevelWithoutId } from "../data/schema";
 
 const FIREBASE_KEY = "Levels";

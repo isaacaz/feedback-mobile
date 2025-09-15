@@ -10,9 +10,9 @@ import {
   QueryConstraint,
   where,
 } from "firebase/firestore";
-import { FirebaseDB } from "@/firebase/config";
+import { FirebaseDB } from "~/firebase/config";
 
-import { FirebaseParamsQuery } from "@/modules/shared/types/firebase-params-query";
+import { FirebaseParamsQuery } from "~/modules/shared/types/firebase-params-query";
 import { Department } from "../data/schema";
 
 const FIREBASE_KEY = "Departments";

@@ -5,7 +5,7 @@ import React from "react";
 
 import * as ToggleGroupPrimitive from "../primitives/toggle-group";
 import { toggleTextVariants, toggleVariants } from "./toggle";
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 import { TextClassContext } from "./text";
 
 const ToggleGroupContext = React.createContext<VariantProps<

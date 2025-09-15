@@ -2,7 +2,7 @@ import React from "react";
 import { View } from "react-native";
 
 import * as RadioGroupPrimitive from "../primitives/radio-group";
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 
 const RadioGroup = React.forwardRef<
   React.ComponentRef<typeof RadioGroupPrimitive.Root>,

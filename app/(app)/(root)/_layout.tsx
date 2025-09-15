@@ -1,12 +1,12 @@
 import * as ExpoNavigationBar from "expo-navigation-bar";
 import * as ExpoStatusBar from "expo-status-bar";
-import { Redirect, Slot } from "expo-router";
+import { Href, Redirect, Slot } from "expo-router";
 
 import React from "react";
 import { AppState } from "react-native";
 
-import { useDeviceStore } from "@/store/use-device-store";
-import { useRegistrationDeviceStore } from "@/store/use-registration-device-store";
+import { useDeviceStore } from "~/store/use-device-store";
+import { useRegistrationDeviceStore } from "~/store/use-registration-device-store";
 
 const Layout = () => {
   const { device } = useDeviceStore();
@@ -38,15 +38,15 @@ const Layout = () => {
   const existsRegisteredDevices = registeredDevices.length > 0;
 
   if (!device?.id && existsRegisteredDevices) {
-    return <Redirect href={"/devices"} />;
+    return <Redirect href={"/devices" as Href} />;
   }
 
   if (!status && !existsRegisteredDevices) {
-    return <Redirect href={"/get-started"} />;
+    return <Redirect href={"/get-started" as Href} />;
   }
 
   if (status === "Pendiente" || status === "Inactivo") {
-    return <Redirect href={"/confirmation"} />;
+    return <Redirect href={"/confirmation" as Href} />;
   }
 
   return <Slot />;

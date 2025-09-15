@@ -11,10 +11,10 @@ import {
   where,
 } from "firebase/firestore";
 
-import { FirebaseParamsQuery } from "@/modules/shared/types/firebase-params-query";
+import { FirebaseParamsQuery } from "~/modules/shared/types/firebase-params-query";
 import { Announcement } from "../data/schema";
-import { FirebaseDB } from "@/firebase/config";
-import resourceService from "@/modules/resources/services/resource-service";
+import { FirebaseDB } from "~/firebase/config";
+import resourceService from "~/modules/resources/services/resource-service";
 
 const FIREBASE_KEY = "Announcements";
 

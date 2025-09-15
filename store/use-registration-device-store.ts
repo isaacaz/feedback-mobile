@@ -3,8 +3,8 @@ import { createJSONStorage, persist } from "zustand/middleware";
 
 import AsyncStorage from "@react-native-async-storage/async-storage";
 
-import { Department } from "@/modules/departments/data/schema";
-import { Device } from "@/modules/devices/data/schema";
+import { Department } from "../modules/departments/data/schema";
+import { Device } from "../modules/devices/data/schema";
 
 type Store = {
   idDeviceDocument: string;

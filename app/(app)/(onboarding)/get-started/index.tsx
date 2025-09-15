@@ -1,12 +1,12 @@
-import { Link } from "expo-router";
-import { ChevronRight } from "lucide-react-native";
+import { Href, Link } from "expo-router";
+import { ChevronRight } from "~/components/icons";
 
 import { View } from "react-native";
 import { ScrollView } from "react-native-gesture-handler";
 
-import { Button } from "@/components/ui/button";
-import { Text } from "@/components/ui/text";
-import { OnboardingAnimation } from "@/modules/onboarding/components/onboarding-animation";
+import { Button } from "~/components/ui/button";
+import { Text } from "~/components/ui/text";
+import { OnboardingAnimation } from "~/modules/onboarding/components/onboarding-animation";
 
 const GetStartedPage = () => {
   return (
@@ -35,7 +35,7 @@ const GetStartedPage = () => {
           <View className="h-4 w-4 rounded-full bg-white" />
         </View>
 
-        <Link href={"/register-department"} asChild>
+        <Link href={"/register-department" as Href} asChild>
           <Button
             size={"icon"}
             className="h-16 w-16 rounded-full md:h-20 md:w-20"

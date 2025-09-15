@@ -1,4 +1,4 @@
-import { X } from "lucide-react-native";
+import { X } from "~/components/icons";
 import type { BottomSheetFooterProps as GBottomSheetFooterProps } from "@gorhom/bottom-sheet";
 import {
   BottomSheetBackdrop,
@@ -22,7 +22,7 @@ import {
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
 import * as Slot from "../primitives/slot";
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 import { Button } from "./button";
 
 type BottomSheetRef = React.ComponentRef<typeof View>;

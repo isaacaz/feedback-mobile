@@ -1,6 +1,6 @@
 import z from "zod";
 
-import { resourceSchema } from "@/modules/resources/data/schema";
+import { resourceSchema } from "~/modules/resources/data/schema";
 
 export const announcementSchema = z.object({
   id: z.string(),

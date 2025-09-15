@@ -1,7 +1,7 @@
 import { z } from "zod";
 
-import { departmentSchema } from "@/modules/departments/data/schema";
-import { userSchema } from "@/modules/users/data/schema";
+import { departmentSchema } from "~/modules/departments/data/schema";
+import { userSchema } from "~/modules/users/data/schema";
 
 export const deviceSchema = z.object({
   id: z.string(),

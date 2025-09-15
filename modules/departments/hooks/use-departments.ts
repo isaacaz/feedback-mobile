@@ -1,8 +1,8 @@
 import { UndefinedInitialDataOptions, useQuery } from "@tanstack/react-query";
 
-import { FirebaseParamsQuery } from "@/modules/shared/types/firebase-params-query";
+import { FirebaseParamsQuery } from "~/modules/shared/types/firebase-params-query";
 import { Department } from "../data/schema";
-import { ConfigQuery } from "@/modules/shared/types/config-query";
+import { ConfigQuery } from "~/modules/shared/types/config-query";
 import departmentService from "../services/department-service";
 
 export const useDepartments = (

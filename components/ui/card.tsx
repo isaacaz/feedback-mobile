@@ -2,7 +2,7 @@ import React from "react";
 import { Text, View } from "react-native";
 
 import { TextRef, ViewRef } from "../primitives/types";
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 import { TextClassContext } from "./text";
 
 const Card = React.forwardRef<

@@ -1,7 +1,7 @@
 import { addDoc, collection } from "firebase/firestore";
 
 import { RatingWithoutId } from "../data/schema";
-import { FirebaseDB } from "@/firebase/config";
+import { FirebaseDB } from "~/firebase/config";
 
 const FIREBASE_KEY = "Ratings";
 

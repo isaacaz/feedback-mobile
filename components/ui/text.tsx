@@ -3,7 +3,7 @@ import { Text as RNText } from "react-native";
 
 import * as Slot from "../primitives/slot";
 import { SlottableTextProps, TextRef } from "../primitives/types";
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 
 const TextClassContext = React.createContext<string | undefined>(undefined);
 

@@ -7,7 +7,7 @@ import { useForm } from "react-hook-form";
 import { ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 
-import { getHabits, setHabits } from "@/lib/storage";
+import { getHabits, setHabits } from "~/lib/storage";
 import {
   Form,
   FormField,
@@ -16,19 +16,19 @@ import {
   FormSelect,
   FormSwitch,
   FormTextarea,
-} from "@/components/ui/form";
+} from "~/components/ui/form";
 import {
   SelectContent,
   SelectGroup,
   SelectItem,
   SelectTrigger,
   SelectValue,
-} from "@/components/ui/select";
-import { cn } from "@/lib/utils";
-import { Text } from "@/components/ui/text";
-import { RadioGroupItem } from "@/components/ui/radio-group";
-import { Label } from "@/components/ui/label";
-import { Button } from "@/components/ui/button";
+} from "~/components/ui/select";
+import { cn } from "~/lib/utils";
+import { Text } from "~/components/ui/text";
+import { RadioGroupItem } from "~/components/ui/radio-group";
+import { Label } from "~/components/ui/label";
+import { Button } from "~/components/ui/button";
 
 const HabitCategories = [
   { value: "tom@cruise.com", label: "Health And Wellness" },

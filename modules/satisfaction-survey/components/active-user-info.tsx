@@ -1,9 +1,9 @@
-import { User2 } from "lucide-react-native";
+import { User2 } from "~/components/icons";
 import { View, ViewProps } from "react-native";
 
-import { Text } from "@/components/ui/text";
-import { cn } from "@/lib/utils";
-import { useDeviceStore } from "@/store/use-device-store";
+import { Text } from "~/components/ui/text";
+import { cn } from "~/lib/utils";
+import { useDeviceStore } from "~/store/use-device-store";
 
 type ActiveUserInfoProps = ViewProps;
 

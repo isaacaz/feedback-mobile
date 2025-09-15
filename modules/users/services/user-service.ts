@@ -1,7 +1,7 @@
 import { collection, doc, getDoc, getDocs } from "firebase/firestore";
 
-import { FirebaseDB } from "@/firebase/config";
 import { User } from "../data/schema";
+import { FirebaseDB } from "~/firebase/config";
 
 const FIREBASE_KEY = "Users";
 

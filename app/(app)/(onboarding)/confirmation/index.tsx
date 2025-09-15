@@ -1,8 +1,8 @@
 import { View } from "react-native";
 import { ScrollView } from "react-native-gesture-handler";
 
-import { Text } from "@/components/ui/text";
-import { ConfirmationPendingAnimation } from "@/modules/onboarding/components/confirmation-pending-animation";
+import { Text } from "~/components/ui/text";
+import { ConfirmationPendingAnimation } from "~/modules/onboarding/components/confirmation-pending-animation";
 
 const ConfirmationPage = () => {
   return (

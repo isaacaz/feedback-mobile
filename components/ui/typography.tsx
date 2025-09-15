@@ -3,7 +3,7 @@ import { Platform, Text as RNText } from "react-native";
 
 import { SlottableTextProps, TextRef } from "../primitives/types";
 import * as Slot from "../primitives/slot";
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 
 const H1 = React.forwardRef<TextRef, SlottableTextProps>(
   ({ className, asChild = false, ...props }, ref) => {

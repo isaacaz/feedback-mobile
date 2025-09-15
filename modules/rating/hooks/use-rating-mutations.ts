@@ -1,6 +1,6 @@
 import { useMutation, useQueryClient } from "@tanstack/react-query";
 
-import { useDeviceStore } from "@/store/use-device-store";
+import { useDeviceStore } from "~/store/use-device-store";
 import { RatingWithoutId } from "../data/schema";
 import ratingService from "../services/rating-service";
 

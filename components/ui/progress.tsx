@@ -9,7 +9,7 @@ import Animated, {
 import { Platform } from "react-native";
 
 import * as ProgressPrimitive from "../primitives/progress";
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 
 const Progress = React.forwardRef<
   React.ComponentRef<typeof ProgressPrimitive.Root>,

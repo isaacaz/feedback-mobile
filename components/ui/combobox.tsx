@@ -1,4 +1,4 @@
-import { Check, ChevronsUpDown, Search } from "lucide-react-native";
+import { Check, ChevronsUpDown, Search } from "~/components/icons";
 
 import React from "react";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
@@ -13,7 +13,7 @@ import {
 } from "./bottom-sheet";
 import { ListRenderItemInfo, Text, View } from "react-native";
 
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 import { Button, buttonTextVariants, buttonVariants } from "./button";
 
 const HEADER_HEIGHT = 130;

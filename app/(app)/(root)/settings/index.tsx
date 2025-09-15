@@ -1,4 +1,4 @@
-import { ArrowLeft } from "lucide-react-native";
+import { ArrowLeft } from "~/components/icons";
 import { router } from "expo-router";
 
 import { Pressable, View } from "react-native";
@@ -9,11 +9,11 @@ import {
   BottomSheetHeader,
   BottomSheetOpenTrigger,
   BottomSheetView,
-} from "@/components/ui/bottom-sheet.native";
-import { Button } from "@/components/ui/button";
-import CounterInput from "@/components/ui/counter-input";
-import { Text } from "@/components/ui/text";
-import { useAppConfigStore } from "@/store/use-app-config";
+} from "~/components/ui/bottom-sheet.native";
+import { Button } from "~/components/ui/button";
+import CounterInput from "~/components/ui/counter-input";
+import { Text } from "~/components/ui/text";
+import { useAppConfigStore } from "~/store/use-app-config";
 
 const msToSeg = (ms: number) => ms / 1000;
 const segToMs = (seg: number) => seg * 1000;

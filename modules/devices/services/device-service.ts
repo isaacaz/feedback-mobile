@@ -14,11 +14,11 @@ import {
   where,
 } from "firebase/firestore";
 
-import { FirebaseParamsQuery } from "@/modules/shared/types/firebase-params-query";
+import { FirebaseParamsQuery } from "~/modules/shared/types/firebase-params-query";
 import { Device, DeviceWithoutId } from "../data/schema";
-import { FirebaseDB } from "@/firebase/config";
-import { useDeviceStore } from "@/store/use-device-store";
-import { sanitizeData } from "@/lib/sanitize-data";
+import { FirebaseDB } from "~/firebase/config";
+import { useDeviceStore } from "~/store/use-device-store";
+import { sanitizeData } from "~/lib/sanitize-data";
 
 const FIREBASE_KEY = "Devices";
 

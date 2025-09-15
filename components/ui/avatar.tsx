@@ -1,7 +1,7 @@
 import React from "react";
 
 import * as AvatarPrimitive from "../primitives/avatar";
-import { cn } from "@/lib/utils";
+import { cn } from "~/lib/utils";
 
 const Avatar = React.forwardRef<
   React.ComponentRef<typeof AvatarPrimitive.Root>,

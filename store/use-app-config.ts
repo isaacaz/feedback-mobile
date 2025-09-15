@@ -1,7 +1,7 @@
 import { type StateCreator, create } from "zustand";
 import { persist } from "zustand/middleware";
 
-import mmkvMiddleware from "@/lib/storage/mmkv-middleware";
+import mmkvMiddleware from "../lib/storage/mmkv-middleware";
 
 type Store = {
   waitingTimeAfterVoting: number;
