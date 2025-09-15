@@ -11,7 +11,8 @@ import {
 } from "@gorhom/bottom-sheet";
 import type { BottomSheetFlatListProps as GBottomSheetFlatListProps } from "@gorhom/bottom-sheet/lib/typescript/components/bottomSheetScrollable/types";
 
-import React, { useCallback } from "react";
+import * as React from "react";
+import { useCallback } from "react";
 import {
   GestureResponderEvent,
   Keyboard,

@@ -1,7 +1,7 @@
 import { cva, VariantProps } from "class-variance-authority";
 import { LucideIcon } from "lucide-react-native";
 
-import React from "react";
+import * as React from "react";
 
 import * as TogglePrimitive from "../primitives/toggle";
 import { TextClassContext } from "./text";

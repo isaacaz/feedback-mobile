@@ -1,6 +1,6 @@
 import * as Progress from "@radix-ui/react-progress";
 
-import React from "react";
+import * as React from "react";
 import { View } from "react-native";
 
 import { ProgressRootProps } from "./types";

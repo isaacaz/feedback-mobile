@@ -1,6 +1,6 @@
 import { X } from "~/components/icons";
 
-import React from "react";
+import * as React from "react";
 import { Platform, StyleSheet, View } from "react-native";
 import Animated, { FadeIn, FadeOut } from "react-native-reanimated";
 

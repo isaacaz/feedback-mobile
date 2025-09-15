@@ -15,7 +15,7 @@ import {
 import { BottomSheetModalMethods } from "@gorhom/bottom-sheet/lib/typescript/types";
 
 import { useTheme } from "@react-navigation/native";
-import React from "react";
+import * as React from "react";
 import {
   GestureResponderEvent,
   Keyboard,

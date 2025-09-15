@@ -1,6 +1,6 @@
 import { Check } from "~/components/icons";
 
-import React from "react";
+import * as React from "react";
 import { Platform } from "react-native";
 
 import * as CheckboxPrimitive from "../primitives/checkbox";

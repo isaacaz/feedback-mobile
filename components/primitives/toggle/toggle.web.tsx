@@ -1,6 +1,6 @@
 import * as Toggle from "@radix-ui/react-toggle";
 
-import React from "react";
+import * as React from "react";
 import { GestureResponderEvent, Pressable } from "react-native";
 
 import { PressableRef, SlottablePressableProps } from "../types";

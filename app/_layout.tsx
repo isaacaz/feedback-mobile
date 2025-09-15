@@ -5,7 +5,7 @@ import { StatusBar } from "expo-status-bar";
 import { BottomSheetModalProvider } from "@gorhom/bottom-sheet";
 import { Toasts } from "@backpackapp-io/react-native-toast";
 
-import React from "react";
+import * as React from "react";
 import { Theme, ThemeProvider } from "@react-navigation/native";
 import { LogBox, Platform } from "react-native";
 import { KeyboardProvider } from "react-native-keyboard-controller";

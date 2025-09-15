@@ -1,6 +1,6 @@
 import { create } from "zustand";
 
-import React from "react";
+import * as React from "react";
 import { Platform, View, ViewStyle } from "react-native";
 
 const DEFAULT_PORTAL_HOST = "INTERNAL_PRIMITIVE_DEFAULT_HOST_NAME";

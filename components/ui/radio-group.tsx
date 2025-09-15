@@ -1,4 +1,4 @@
-import React from "react";
+import * as React from "react";
 import { View } from "react-native";
 
 import * as RadioGroupPrimitive from "../primitives/radio-group";

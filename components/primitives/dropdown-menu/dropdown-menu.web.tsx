@@ -1,6 +1,6 @@
 import * as DropdownMenu from "@radix-ui/react-dropdown-menu";
 
-import React from "react";
+import * as React from "react";
 import { GestureResponderEvent, Pressable, Text, View } from "react-native";
 
 import {

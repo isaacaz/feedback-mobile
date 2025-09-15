@@ -1,4 +1,4 @@
-import React from "react";
+import * as React from "react";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import { Platform, StyleSheet } from "react-native";
 import Animated, { FadeIn, FadeOut } from "react-native-reanimated";

@@ -1,6 +1,6 @@
 import { cn } from "~/lib/utils";
 
-import React from "react";
+import * as React from "react";
 import { TextInput } from "react-native";
 
 const Input = React.forwardRef<

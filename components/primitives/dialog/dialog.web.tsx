@@ -1,6 +1,6 @@
 import * as Dialog from "@radix-ui/react-dialog";
 
-import React from "react";
+import * as React from "react";
 import { GestureResponderEvent, Pressable, View, Text } from "react-native";
 
 import {

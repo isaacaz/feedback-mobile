@@ -1,6 +1,6 @@
 import { Check, ChevronsUpDown, Search } from "~/components/icons";
 
-import React from "react";
+import * as React from "react";
 import { useSafeAreaInsets } from "react-native-safe-area-context";
 import {
   BottomSheet,

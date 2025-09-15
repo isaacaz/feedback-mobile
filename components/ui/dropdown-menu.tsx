@@ -5,7 +5,7 @@ import {
   ChevronUp,
 } from "~/components/icons";
 
-import React from "react";
+import * as React from "react";
 import {
   Platform,
   StyleProp,

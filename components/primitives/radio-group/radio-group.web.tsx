@@ -1,6 +1,6 @@
 import * as RadioGroup from "@radix-ui/react-radio-group";
 
-import React from "react";
+import * as React from "react";
 import { GestureResponderEvent, Pressable, View } from "react-native";
 
 import { RadioGroupItemProps, RadioGroupRootProps } from "./types";

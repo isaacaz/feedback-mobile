@@ -2,7 +2,7 @@ import { Stack, useRouter } from "expo-router";
 import { zodResolver } from "@hookform/resolvers/zod";
 import z from "zod";
 
-import React from "react";
+import * as React from "react";
 import { useForm } from "react-hook-form";
 import { ScrollView, View } from "react-native";
 import { useSafeAreaInsets } from "react-native-safe-area-context";

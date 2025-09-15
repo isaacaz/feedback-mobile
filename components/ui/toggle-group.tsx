@@ -1,7 +1,7 @@
 import { LucideIcon } from "lucide-react-native";
 
 import { VariantProps } from "class-variance-authority";
-import React from "react";
+import * as React from "react";
 
 import * as ToggleGroupPrimitive from "../primitives/toggle-group";
 import { toggleTextVariants, toggleVariants } from "./toggle";

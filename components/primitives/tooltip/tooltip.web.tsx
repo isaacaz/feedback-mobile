@@ -1,6 +1,6 @@
 import * as Tooltip from "@radix-ui/react-tooltip";
 
-import React from "react";
+import * as React from "react";
 import { GestureResponderEvent, Pressable, View } from "react-native";
 
 import {

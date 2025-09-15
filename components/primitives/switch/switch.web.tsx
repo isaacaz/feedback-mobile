@@ -1,6 +1,6 @@
 import * as Switch from "@radix-ui/react-switch";
 
-import React from "react";
+import * as React from "react";
 import { GestureResponderEvent, Pressable, View } from "react-native";
 
 import {

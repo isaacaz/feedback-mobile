@@ -1,4 +1,4 @@
-import React from "react";
+import * as React from "react";
 
 import * as AvatarPrimitive from "../primitives/avatar";
 import { cn } from "~/lib/utils";

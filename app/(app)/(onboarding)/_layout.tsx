@@ -1,4 +1,4 @@
-import React from "react";
+import * as React from "react";
 import * as ExpoStatusBar from "expo-status-bar";
 import * as ExpoNavigationBar from "expo-navigation-bar";
 import { Href, Redirect, Slot } from "expo-router";

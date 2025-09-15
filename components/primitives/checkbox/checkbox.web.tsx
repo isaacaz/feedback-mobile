@@ -1,6 +1,6 @@
 import * as Checkbox from "@radix-ui/react-checkbox";
 
-import React from "react";
+import * as React from "react";
 import { GestureResponderEvent, Pressable, View } from "react-native";
 
 import {

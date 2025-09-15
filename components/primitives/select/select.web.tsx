@@ -1,6 +1,6 @@
 import * as Select from "@radix-ui/react-select";
 
-import React from "react";
+import * as React from "react";
 import { Pressable, Text, View } from "react-native";
 
 import {
