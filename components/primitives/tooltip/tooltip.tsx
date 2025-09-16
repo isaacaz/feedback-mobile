@@ -37,7 +37,7 @@ interface IRootContext extends RootContext {
   nativeID: string;
 }
 
-const RootContext = React.createContext<IRootContext | null>(null);
+const TooltipContext = React.createContext<IRootContext | null>(null);
 
 const Root = React.forwardRef<ViewRef, SlottableViewProps & TooltipRootProps>(
   (
@@ -67,7 +67,7 @@ const Root = React.forwardRef<ViewRef, SlottableViewProps & TooltipRootProps>(
 
     const Component = asChild ? Slot.View : View;
     return (
-      <RootContext.Provider
+      <TooltipContext.Provider
         value={{
           open,
           onOpenChange,
@@ -79,7 +79,7 @@ const Root = React.forwardRef<ViewRef, SlottableViewProps & TooltipRootProps>(
         }}
       >
         <Component ref={ref} {...viewProps} />
-      </RootContext.Provider>
+      </TooltipContext.Provider>
     );
   }
 );
@@ -87,7 +87,7 @@ const Root = React.forwardRef<ViewRef, SlottableViewProps & TooltipRootProps>(
 Root.displayName = "RootNativeTooltip";
 
 function useTooltipContext() {
-  const context = React.useContext(RootContext);
+  const context = React.useContext(TooltipContext);
   if (!context) {
     throw new Error(
       "Tooltip compound components cannot be rendered outside the Tooltip component"
@@ -152,7 +152,9 @@ function Portal({ forceMount, hostName, children }: TooltipPortalProps) {
 
   return (
     <RNPPortal hostName={hostName} name={`${value.nativeID}_portal`}>
-      <RootContext.Provider value={value}>{children}</RootContext.Provider>
+      <TooltipContext.Provider value={value}>
+        {children}
+      </TooltipContext.Provider>
     </RNPPortal>
   );
 }

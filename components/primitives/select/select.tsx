@@ -45,7 +45,7 @@ interface IRootContext extends RootContext {
   nativeID: string;
 }
 
-const RootContext = React.createContext<IRootContext | null>(null);
+const SelectContext = React.createContext<IRootContext | null>(null);
 
 const Root = React.forwardRef<ViewRef, SlottableViewProps & SelectRootProps>(
   (
@@ -80,7 +80,7 @@ const Root = React.forwardRef<ViewRef, SlottableViewProps & SelectRootProps>(
 
     const Component = asChild ? Slot.View : View;
     return (
-      <RootContext.Provider
+      <SelectContext.Provider
         value={{
           value,
           onValueChange,
@@ -95,15 +95,15 @@ const Root = React.forwardRef<ViewRef, SlottableViewProps & SelectRootProps>(
         }}
       >
         <Component ref={ref} {...viewProps} />
-      </RootContext.Provider>
+      </SelectContext.Provider>
     );
   }
 );
 
 Root.displayName = "RootNativeSelect";
 
-function useRootContext() {
-  const context = React.useContext(RootContext);
+function useSelectContext() {
+  const context = React.useContext(SelectContext);
   if (!context) {
     throw new Error(
       "Select compound components cannot be rendered outside the Select component"
@@ -120,7 +120,7 @@ const Trigger = React.forwardRef<PressableRef, SlottablePressableProps>(
       onOpenChange,
       disabled: disabledRoot,
       setTriggerPosition,
-    } = useRootContext();
+    } = useSelectContext();
 
     React.useImperativeHandle(ref, () => {
       if (!triggerRef.current) {
@@ -157,7 +157,7 @@ Trigger.displayName = "TriggerNativeSelect";
 
 const Value = React.forwardRef<TextRef, SlottableTextProps & SelectValueProps>(
   ({ asChild, placeholder, ...props }, ref) => {
-    const { value } = useRootContext();
+    const { value } = useSelectContext();
     const Component = asChild ? Slot.Text : Text;
     return (
       <Component ref={ref} {...props}>
@@ -173,7 +173,7 @@ Value.displayName = "ValueNativeSelect";
  * @warning when using a custom `<PortalHost />`, you might have to adjust the Content's sideOffset.
  */
 function Portal({ forceMount, hostName, children }: SelectPortalProps) {
-  const value = useRootContext();
+  const value = useSelectContext();
 
   if (!value.triggerPosition) {
     return null;
@@ -187,7 +187,7 @@ function Portal({ forceMount, hostName, children }: SelectPortalProps) {
 
   return (
     <RNPPortal hostName={hostName} name={`${value.nativeID}_portal`}>
-      <RootContext.Provider value={value}>{children}</RootContext.Provider>
+      <SelectContext.Provider value={value}>{children}</SelectContext.Provider>
     </RNPPortal>
   );
 }
@@ -207,7 +207,7 @@ const Overlay = React.forwardRef<
     ref
   ) => {
     const { open, onOpenChange, setTriggerPosition, setContentLayout } =
-      useRootContext();
+      useSelectContext();
 
     function onPress(ev: GestureResponderEvent) {
       if (closeOnPress) {
@@ -264,7 +264,7 @@ const Content = React.forwardRef<
       triggerPosition,
       setContentLayout,
       setTriggerPosition,
-    } = useRootContext();
+    } = useSelectContext();
 
     React.useEffect(() => {
       const backHandler = BackHandler.addEventListener(
@@ -351,7 +351,7 @@ const Item = React.forwardRef<
       onValueChange,
       setTriggerPosition,
       setContentLayout,
-    } = useRootContext();
+    } = useSelectContext();
     function onPress(ev: GestureResponderEvent) {
       if (closeOnPress) {
         setTriggerPosition(null);
@@ -418,7 +418,7 @@ const ItemIndicator = React.forwardRef<
   SlottableViewProps & ForceMountable
 >(({ asChild, forceMount, ...props }, ref) => {
   const { itemValue } = useItemContext();
-  const { value } = useRootContext();
+  const { value } = useSelectContext();
 
   if (!forceMount) {
     if (value?.value !== itemValue) {
@@ -509,7 +509,7 @@ export {
   Value,
   Viewport,
   useItemContext,
-  useRootContext,
+  useSelectContext,
 };
 
 export type { Option } from "./types";
