@@ -32,7 +32,6 @@ const getAll = async () => {
       snapshot.docs.map(async (doc) => {
         const data = doc.data();
         const id = doc.id;
-
         const resource = await resourceService.getById(data.idResource);
 
         return {
@@ -45,7 +44,6 @@ const getAll = async () => {
 
     return data;
   } catch (e: any) {
-    console.error("Error al obtener los datos", e);
     throw new Error("Error al obtener los datos");
   }
 };

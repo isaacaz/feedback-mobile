@@ -93,7 +93,6 @@ export const useDeviceUpdate = () => {
       });
     },
     onError: (error: any) => {
-      console.log(error);
       return error;
     },
   });

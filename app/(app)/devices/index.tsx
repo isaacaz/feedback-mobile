@@ -1,4 +1,4 @@
-import { Check, ChevronDown, Plus, Smartphone } from "~/components/icons";
+import { toast } from "@backpackapp-io/react-native-toast";
 import { Href, Link, router } from "expo-router";
 
 import { View } from "react-native";
@@ -18,6 +18,7 @@ import { cn } from "~/lib/utils";
 import { Device } from "~/modules/devices/data/schema";
 import { useDeviceStore } from "~/store/use-device-store";
 import { useRegistrationDeviceStore } from "~/store/use-registration-device-store";
+import { Check, ChevronDown, Plus, Smartphone } from "~/components/icons";
 
 const DevicesPage = () => {
   const { registeredDevices } = useRegistrationDeviceStore();
@@ -25,9 +26,7 @@ const DevicesPage = () => {
   const { device, setDevice } = useDeviceStore();
 
   const onNextStep = () => {
-    /*   addNewDevice(device)
-      setCompleteRegistration(true)
-      router.push('/'); */
+    toast.error("Selecciona o crea un perfil");
   };
 
   const onSelectDevice = (device: Device) => {

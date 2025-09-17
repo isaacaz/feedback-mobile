@@ -55,17 +55,13 @@ const formSchema = z.object({
   description: z.string().min(1, {
     message: "We need to know.",
   }),
-  category: z.object(
-    { value: z.string(), label: z.string() },
-    {
-      invalid_type_error: "Please select a favorite email.",
-    }
-  ),
+  category: z.object({
+    value: z.string(),
+    label: z.string(),
+  }),
   duration: z.number().int().positive(),
   enableNotifications: z.boolean(),
 });
-
-// TODO: refactor to use UI components
 
 export default function FormScreen() {
   const router = useRouter();
@@ -75,8 +71,6 @@ export default function FormScreen() {
   const form = useForm<z.infer<typeof formSchema>>({
     resolver: zodResolver(formSchema),
     defaultValues: {
-      name: "",
-      description: "",
       duration: 5,
       enableNotifications: false,
     },
@@ -214,7 +208,6 @@ export default function FormScreen() {
                           value={item.value.toString()}
                         />
                         <Label
-                          nativeID={`label-for-${item.label}`}
                           className="capitalize"
                           onPress={onLabelPress(item.value)}
                         >

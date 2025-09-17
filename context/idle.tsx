@@ -7,7 +7,7 @@ import {
   useRef,
   useState,
 } from "react";
-import { PanResponder, View } from "react-native";
+import { View } from "react-native";
 
 const IsIdleContext = createContext(
   {} as {
@@ -25,7 +25,7 @@ export const IdleProvider = ({
 
   const resetInactivityTimeout = useCallback(() => {
     if (timerId.current) {
-      clearTimeout(timerId.current as any);
+      clearTimeout(timerId.current);
     }
     setIsIdle(false);
 
@@ -38,27 +38,14 @@ export const IdleProvider = ({
     resetInactivityTimeout();
     return () => {
       if (timerId.current) {
-        clearTimeout(timerId.current as any);
+        clearTimeout(timerId.current);
       }
     };
   }, [resetInactivityTimeout]);
 
-  const panResponder = useRef(
-    PanResponder.create({
-      onStartShouldSetPanResponderCapture: () => {
-        resetInactivityTimeout();
-        return false;
-      },
-      onMoveShouldSetPanResponderCapture: () => {
-        resetInactivityTimeout();
-        return false;
-      },
-    })
-  ).current;
-
   return (
     <IsIdleContext.Provider value={{ isIdle, resetInactivityTimeout }}>
-      <View style={{ flex: 1 }} {...panResponder.panHandlers}>
+      <View style={{ flex: 1 }} onTouchStart={resetInactivityTimeout}>
         {children}
       </View>
     </IsIdleContext.Provider>

@@ -36,10 +36,9 @@ const LevelsList: React.FC<Props> = ({ onSendSatisfaction }) => {
             key={level.id}
             onPress={() => onSendSatisfaction(level)}
             style={{
-              width: CONTAINER_SIZE,
+              width: CONTAINER_SIZE - 10,
               height: "auto",
             }}
-            textClassName=""
           >
             <View className="flex gap-4 ">
               <View>

@@ -18,6 +18,7 @@ import { useColorScheme } from "~/lib/useColorScheme";
 import { setAndroidNavigationBar } from "~/lib/android-navigation-bar";
 import { IdleProvider } from "~/context/idle";
 import { PortalHost } from "~/components/primitives/portal";
+import "../global.css";
 
 LogBox.ignoreLogs(["Cannot record touch end without a touch start"]);
 
@@ -134,19 +135,18 @@ export default function RootLayout() {
   return (
     <QueryClientProvider client={queryClient}>
       <ThemeProvider value={isDarkColorScheme ? DARK_THEME : LIGHT_THEME}>
-        <IdleProvider timeForInactivity={waitingTimeForInactivity}>
-          <StatusBar style={isDarkColorScheme ? "light" : "dark"} />
-          <GestureHandlerRootView style={{ flex: 1 }}>
+        <GestureHandlerRootView style={{ flex: 1 }}>
+          <IdleProvider timeForInactivity={waitingTimeForInactivity}>
+            <StatusBar style={isDarkColorScheme ? "light" : "dark"} />
             <BottomSheetModalProvider>
               <KeyboardProvider>
                 <Slot />
               </KeyboardProvider>
-
               <Toasts />
             </BottomSheetModalProvider>
-          </GestureHandlerRootView>
-          <PortalHost />
-        </IdleProvider>
+            <PortalHost />
+          </IdleProvider>
+        </GestureHandlerRootView>
       </ThemeProvider>
     </QueryClientProvider>
   );

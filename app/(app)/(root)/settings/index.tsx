@@ -58,7 +58,6 @@ const Settings = () => {
                 {settings[0].description}
               </Text>
             </View>
-
             <Text>{msToSeg(waitingTimeAfterVoting)} seg.</Text>
           </BottomSheetOpenTrigger>
 
@@ -69,12 +68,8 @@ const Settings = () => {
               </View>
             </BottomSheetHeader>
 
-            <BottomSheetView className="pt-2">
-              <Text className="text-gray-500 text-sm">
-                {settings[0].description}
-              </Text>
-
-              <View className="items-center justify-center pt-5">
+            <BottomSheetView className="pt-5">
+              <View className="items-center justify-center pt-12">
                 <CounterInput
                   minValue={5}
                   maxValue={120}
@@ -107,12 +102,8 @@ const Settings = () => {
               </View>
             </BottomSheetHeader>
 
-            <BottomSheetView className="pt-2">
-              <Text className="text-gray-500 text-sm">
-                {settings[1].description}
-              </Text>
-
-              <View className="items-center justify-center pt-5">
+            <BottomSheetView className="pt-5">
+              <View className="items-center justify-center pt-12">
                 <CounterInput
                   minValue={5}
                   maxValue={120}
@@ -140,9 +131,8 @@ const Settings = () => {
 
 const Header = () => {
   return (
-    <View className="flex-row justify-between border-[.5px] border-muted border-b p-4">
+    <View className="flex-row justify-between border-[.5px] border-muted border-b p-4 mt-5">
       <Pressable
-        className=""
         onPress={() => {
           router.back();
         }}

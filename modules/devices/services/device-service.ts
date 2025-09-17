@@ -102,7 +102,6 @@ const getByIdRealtime = (
       }
     },
     (error) => {
-      console.error("Error getting real-time document:", error);
       onError?.(error);
     }
   );

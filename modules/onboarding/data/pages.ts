@@ -16,14 +16,14 @@ const pages: OnboardingPages[] = [
   },
   {
     id: 2,
-    image: require("../assets//animations/Lottie2.json"),
+    image: require("../assets/animations/Lottie2.json"),
     text: "Lorem Ipsum dolor sit amet",
     textColor: "#1e2169",
     backgroundColor: "#bae4fd",
   },
   {
     id: 3,
-    image: require("../assets//animations/Lottie3.json"),
+    image: require("../assets/animations/Lottie3.json"),
     text: "Lorem Ipsum dolor sit amet",
     textColor: "#F15937",
     backgroundColor: "#faeb8a",

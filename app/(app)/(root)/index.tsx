@@ -79,7 +79,6 @@ const IndexPage = () => {
 
   ExpoNavigationBar.addVisibilityListener((visibility) => {
     if (visibility.visibility === "visible") {
-      console.log("HIDEN");
       ExpoNavigationBar.setVisibilityAsync("hidden");
     }
   });
@@ -140,7 +139,7 @@ const IndexPage = () => {
             <LevelsList onSendSatisfaction={onSendSatisfaction} />
 
             <ActiveUserInfo className="absolute bottom-2 left-2" />
-            <View className="absolute top-2 left-2">
+            <View className="absolute top-5 left-5">
               <Link href={"/settings" as Href}>
                 <Bolt className="text-muted" />
               </Link>
@@ -155,7 +154,7 @@ const IndexPage = () => {
               <SuccessAnimation style={{ top: -20 }} />
             </View>
             <Text
-              className="text-3xl  md:text-6xl  mb-5 text-white"
+              className="text-3xl  md:text-6xl mb-5 text-white"
               fontFamily="Bold"
             >
               ¡Gracias por tu opinión!
@@ -170,4 +169,5 @@ const IndexPage = () => {
     </ScrollView>
   );
 };
+
 export default IndexPage;
