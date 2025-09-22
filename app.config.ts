@@ -34,7 +34,6 @@ export default ({ config }: ConfigContext): ExpoConfig => {
       permissions: [
         "READ_EXTERNAL_STORAGE",
         "WRITE_EXTERNAL_STORAGE",
-        "REQUEST_INSTALL_PACKAGES",
       ],
     },
     web: {
